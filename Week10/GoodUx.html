@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A Much Better Website</title>
+    <meta
+      name="description"
+      content="A simple, accessible, and responsive example of good web design."
+    />
+    <link rel="stylesheet" href="goodUx.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <p class="brand">Better Web</p>
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#topics">Topics</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero container" aria-labelledby="page-title">
+        <h1 id="page-title">Welcome to our Website</h1>
+        <p class="lead">
+          Good web design is simple, readable, and works for everyone. This
+          page shows how small choices make a big difference.
+        </p>
+      </section>
+
+      <section id="about" class="container" aria-labelledby="about-title">
+        <h2 id="about-title">What makes a site easy to use?</h2>
+        <p>
+          Clear text, comfortable spacing, and good contrast help people read
+          and understand content quickly. Layouts that adapt to any screen
+          size make sure phones, tablets, and desktops all get a great
+          experience.
+        </p>
+        <p>
+          Accessibility matters too. Descriptive labels, meaningful headings,
+          and keyboard-friendly controls let more people use the site,
+          including those who rely on assistive technology.
+        </p>
+        <figure>
+          <img
+            src="https://byui-cit.github.io/learning-modules/img/ux-good.jpg"
+            alt="A clean, well-lit workspace with a laptop showing a tidy web page design"
+            width="1000"
+            height="600"
+            loading="lazy"
+          />
+          <figcaption>Clear, well-sized images support the content.</figcaption>
+        </figure>
+      </section>
+
+      <section id="topics" class="container" aria-labelledby="topics-title">
+        <h2 id="topics-title">Topics to explore</h2>
+        <p>Long lists are easier to scan when they are split into pages.</p>
+        <ul class="topic-list">
+          <li>Readable typography</li>
+          <li>Color and contrast</li>
+          <li>Whitespace and layout</li>
+          <li>Responsive design</li>
+          <li>Keyboard navigation</li>
+          <li>Alt text for images</li>
+        </ul>
+
+        <nav aria-label="Topic pages">
+          <ul class="pagination">
+            <li>
+              <a href="#topics" aria-disabled="true" class="disabled"
+                >Previous</a
+              >
+            </li>
+            <li><a href="#topics" aria-current="page">1</a></li>
+            <li><a href="#topics" aria-label="Page 2">2</a></li>
+            <li><a href="#topics" aria-label="Page 3">3</a></li>
+            <li><a href="#topics">Next</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <section id="contact" class="container" aria-labelledby="contact-title">
+        <h2 id="contact-title">Say hello</h2>
+        <p>Tell us your name and we'll be in touch. All fields are required.</p>
+        <form class="card" action="#" method="post">
+          <label for="name">Your name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            autocomplete="name"
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Better Web. Built with accessibility in mind.</p>
+      </div>
+    </footer>
+  </body>
+</html>
