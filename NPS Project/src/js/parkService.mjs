@@ -178,6 +178,7 @@ const park = {
   name: "Yellowstone",
   designation: "National Park"
 };
+
 const parkInfoLinks = [
   {
     name: "Current Conditions &#x203A;",
@@ -240,4 +241,9 @@ export async function getParkAlerts(code) {
 export async function getParkVisitorCenters(code) {
   const parkData = await getJson(`visitorcenters?parkCode=${code}`);
   return parkData.data;
+}
+
+export async function getParkVisitorCenterDetails(id) {
+  const parkData = await getJson(`visitorcenters?id=${id}`);
+  return parkData.data[0];
 }

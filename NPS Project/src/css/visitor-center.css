@@ -1,0 +1,123 @@
+/* page title */
+.vc-name {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-family: var(--bs-font-serif);
+  font-size: 2em;
+  font-weight: normal;
+}
+
+.vc-name .icon {
+  width: 1.2em;
+  height: 1.2em;
+  flex: 0 0 auto;
+}
+
+/* spacing between the three sections */
+.vc-info,
+.vc-details-list,
+.vc-gallery {
+  margin-bottom: 1.5rem;
+}
+
+/* intro: image + paragraph */
+.vc-info figure {
+  margin: 0 0 1em 0;
+}
+
+.vc-info img {
+  display: block;
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.vc-info figcaption {
+  font-size: 0.8em;
+  color: var(--bs-grey-2);
+  margin-top: 0.5em;
+}
+
+.vc-info figcaption span {
+  display: block;
+  color: var(--bs-pablo);
+}
+
+/* accordions */
+.vc-details-list details {
+  border-top: 1px solid var(--bs-grey-3);
+}
+
+.vc-details-list details:last-child {
+  border-bottom: 1px solid var(--bs-grey-3);
+}
+
+.vc-details-list summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.75em 0.5em;
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none; /* hides the default triangle */
+}
+
+.vc-details-list summary::-webkit-details-marker {
+  display: none; /* same thing, for Safari */
+}
+
+/* our own open/closed marker */
+.vc-details-list summary::after {
+  content: "+";
+  margin-left: auto;
+  font-size: 1.4em;
+}
+
+.vc-details-list details[open] > summary::after {
+  content: "\2212"; /* a minus sign */
+}
+
+.vc-details-list summary .icon {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+}
+
+/* the content inside each accordion */
+.vc-details-list details > :not(summary) {
+  margin: 0 1em 1em 2.5em;
+}
+
+.vc-details-list h3 {
+  font-size: 1em;
+  margin: 0.5em 0;
+}
+
+/* gallery */
+.vc-gallery h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 1.4em;
+}
+
+.vc-gallery .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.vc-gallery ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.5em;
+}
+
+.vc-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover; /* crops to a square instead of squishing */
+}
